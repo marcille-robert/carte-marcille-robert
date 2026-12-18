@@ -1,6 +1,6 @@
 // Service worker : la carte reste utilisable sans réseau (bord de l'étang).
 // Stratégie : réseau d'abord (pour avoir la dernière version), cache si le réseau ne répond pas.
-const CACHE = 'marcille-robert-3b26a82e01';
+const CACHE = 'marcille-robert-ea60bc5399';
 const FICHIERS = ['./', 'index.html', 'manifest.webmanifest', 'icone-192.png', 'icone-512.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FICHIERS)).then(() => self.skipWaiting()));
